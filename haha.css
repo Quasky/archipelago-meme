@@ -1,0 +1,17 @@
+@font-face {
+    font-family: "Linefont";
+    src: url('fonts/Linefont-VariableFont_wdth\,wght.ttf') format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+button {
+    background-color: blanchedalmond;
+    color:aqua;
+    border: 3px solid #307e82
+}
+
+center {
+    font-family: 'Linefont', Roboto;
+}
